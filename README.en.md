@@ -59,36 +59,60 @@ I develop AI-assisted analysis products and operational tools used by healthcare
 <table>
   <tr>
     <td width="33.33%" valign="top">
+      <a href="https://feys-arcade.vercel.app"><img src="./assets/projects/feys-arcade.png" alt="FEYS Attic Arcade cover" width="100%" /></a>
+      <br /><strong>FEYS Arcade</strong><br />
+      <sub>A hub where ten browser games I built run instantly, no install</sub><br />
+      <a href="https://feys-arcade.vercel.app">Play</a> · <a href="https://feys-assets.vercel.app">Assets</a>
+    </td>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/gook-lab/orca-agent-scheduler"><img src="./assets/projects/agent-scheduler.png" alt="Agent Scheduler panel with schedules grouped by terminal" width="100%" /></a>
+      <br /><strong>Agent Scheduler</strong><br />
+      <sub>An Orca plugin that sends prompts to AI agent terminals at set times</sub><br />
+      <a href="https://github.com/gook-lab/orca-agent-scheduler">Code</a> · <a href="https://github.com/gook-lab/orca-agent-scheduler/releases">Releases</a>
+    </td>
+    <td width="33.33%" valign="top">
       <a href="https://pig-ma.vercel.app"><img src="./assets/projects/pig-ma.png" alt="pig-ma infinite canvas" width="100%" /></a>
       <br /><strong>pig-ma</strong><br />
       <sub>An infinite canvas for shapes, rich text, connectors, and comments</sub><br />
       <a href="https://github.com/gook-lab/pig-ma">Code</a> · <a href="https://pig-ma.vercel.app">Demo</a>
     </td>
-    <td width="33.33%" valign="top">
-      <a href="https://saju-blond-six.vercel.app"><img src="./assets/projects/myeongri-seojae.png" alt="myeongri-seojae intro" width="100%" /></a>
-      <br /><strong>myeongri-seojae</strong><br />
-      <sub>A calm interface for exploring ten-year cycles and yearly changes</sub><br />
-      <a href="https://github.com/gook-lab/myeongri-seojae">Code</a> · <a href="https://saju-blond-six.vercel.app">Demo</a>
-    </td>
-    <td width="33.33%" valign="top">
-      <a href="https://github.com/gook-lab/crypt-survivors"><img src="./assets/projects/crypt-survivors.png" alt="Crypt Survivors title screen" width="100%" /></a>
-      <br /><strong>Crypt Survivors</strong><br />
-      <sub>A bullet-heaven roguelite with rendering-independent game simulation</sub><br />
-      <a href="https://github.com/gook-lab/crypt-survivors">Code</a>
-    </td>
   </tr>
 </table>
+
+### 🕹️ FEYS Arcade — Ten Browser Games · Shared Asset Hub
+
+[FEYS Attic Arcade](https://feys-arcade.vercel.app) gathers the games I build in one place. It collects each game's deploy status and latest update onto its card and keeps patch notes in Korean and English. The 3D models, sprites, and sounds the games use live in an [asset hub](https://feys-assets.vercel.app), versioned and license-checked as bundles.
+
+| Game | Description | Stack |
+| --- | --- | --- |
+| [Rift Dungeon](https://rift-dungeon.vercel.app) | A 2.5D pixel beat 'em up built on launches, counters, and combos | Phaser 3 · TypeScript |
+| [Lantern Keep](https://lantern-keep.vercel.app) | A 3D tower defense where you fight as a hero and grow towers to guard the lantern | three.js · React · TypeScript |
+| [Moonhalo](https://moonhalo-gamma.vercel.app) | A 3D horde survival game where two weapons merge into a new one | three.js · TypeScript |
+| [Crypt Survivors](https://crypt-survivors-delta.vercel.app) · [Code](https://github.com/gook-lab/crypt-survivors) | A bullet-heaven roguelite balanced through a renderer-free simulation | PixiJS 8 · JavaScript · Vitest |
+| [Water Balloon Arcade](https://water-balloon-arcade-ebon.vercel.app) · [Code](https://github.com/gook-lab/water-balloon-arcade) | A 2D pixel arcade game about trapping rivals with water blasts on a grid | React · JavaScript · Canvas |
+| [Dokkaebi Quest](https://dokkaebi-quest.vercel.app) | A martial-arts side-scrolling RPG built on chained skills | Phaser 3 · React · Supabase |
+| [Oil Traveler](https://oil-forest.vercel.app) · [Code](https://github.com/gook-lab/oil-traveler) | A first-person walk through any place on the map, painted in oil brushstrokes | three.js · JavaScript |
+| [Dotori Isle](https://dotori-isle.vercel.app) | A life sim whose island day follows the real-world clock | React Three Fiber · TypeScript |
+| [Voxel Dungeon](https://voxel-dungeon.vercel.app) | A voxel sandbox that leads into isometric dungeon runs | React Three Fiber · TypeScript |
+| [Dragon Crypt](https://dungeon-craft-nine.vercel.app) | A dungeon RPG where you choose to defeat or spare each foe | PixiJS · JavaScript |
+
+### 🧰 Libraries & Tools — Components · Canvas · Developer Tools
 
 | Project | Description | Stack |
 | --- | --- | --- |
 | [modul](https://github.com/gook-lab/modul) | A headless React component library designed to remain extensible by each product | React · TypeScript · Radix UI · Storybook |
 | [pig-ma](https://github.com/gook-lab/pig-ma) · [Demo](https://pig-ma.vercel.app) | An infinite-canvas library with shapes, rich text, connectors, and comments | React · Konva · Zustand · Tiptap |
+| [Agent Scheduler](https://github.com/gook-lab/orca-agent-scheduler) | An Orca plugin that sends prompts to Claude Code, Codex, or Gemini CLI terminals at set times, waits until the terminal is idle, and records a one-line result | TypeScript · Orca Plugin API |
+| [SysPulse](https://github.com/gook-lab/syspulse) | A macOS menu-bar app for viewing AI-session and process resource use, input waits, and worktrees | Swift · SwiftUI · AppKit |
+
+### 🌱 Apps — Everyday Web Apps
+
+| Project | Description | Stack |
+| --- | --- | --- |
 | [myeongri-seojae](https://github.com/gook-lab/myeongri-seojae) · [Demo](https://saju-blond-six.vercel.app) | A Korean fortune-analysis service for exploring ten-year cycles and yearly changes | React · TypeScript · Tailwind CSS |
 | [nihongo](https://github.com/gook-lab/nihongo) · [Demo](https://nihan-go-test.netlify.app/) | A Japanese-learning PWA combining spaced repetition with an AI tutor | React · Firebase · IndexedDB · Gemini |
-| [SysPulse](https://github.com/gook-lab/syspulse) | A macOS menu-bar app for viewing AI-session and process resource use, input waits, and worktrees | Swift · SwiftUI · AppKit · macOS APIs |
 | [Lunch Picker](https://github.com/gook-lab/lunch-app) · [Demo](https://lunch-app-fawn.vercel.app) | A team lunch app that separates candidate selection from game presentation | React · TypeScript · Firebase · Kakao Maps |
-| [Crypt Survivors](https://github.com/gook-lab/crypt-survivors) | A bullet-heaven roguelite with a renderer-independent JavaScript simulation and PixiJS rendering | JavaScript · PixiJS v8 · Vite · Vitest |
-| [Voxel Dungeon](https://voxel-dungeon.vercel.app) | A browser game connecting a voxel world with isometric dungeon runs | React · TypeScript · Three.js · React Three Fiber · Zustand |
+| [Room Simulator](https://github.com/gook-lab/room-simulator) · [Demo](https://roomcast-flame.vercel.app) | A 3D interior planner: draw a 2D floor plan, then walk through it in first person | React · React Three Fiber · Zustand |
 
 See my [portfolio](https://seonggukyoon-portfolio.vercel.app/) for more projects and detailed implementation notes.
 

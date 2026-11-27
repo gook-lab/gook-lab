@@ -59,36 +59,60 @@ B2C 웹과 WebView, 운영 Admin, 엔터프라이즈 제품을 개발했습니�
 <table>
   <tr>
     <td width="33.33%" valign="top">
+      <a href="https://feys-arcade.vercel.app"><img src="./assets/projects/feys-arcade.png" alt="FEYS 다락 오락실 표지" width="100%" /></a>
+      <br /><strong>FEYS Arcade</strong><br />
+      <sub>직접 만든 브라우저 게임 10종을 설치 없이 바로 하는 게임 허브</sub><br />
+      <a href="https://feys-arcade.vercel.app">Play</a> · <a href="https://feys-assets.vercel.app">Assets</a>
+    </td>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/gook-lab/orca-agent-scheduler"><img src="./assets/projects/agent-scheduler.png" alt="Agent Scheduler 패널 — 터미널별 예약 목록" width="100%" /></a>
+      <br /><strong>Agent Scheduler</strong><br />
+      <sub>Orca 터미널의 AI 에이전트에게 정해진 시각에 프롬프트를 보내는 플러그인</sub><br />
+      <a href="https://github.com/gook-lab/orca-agent-scheduler">Code</a> · <a href="https://github.com/gook-lab/orca-agent-scheduler/releases">Releases</a>
+    </td>
+    <td width="33.33%" valign="top">
       <a href="https://pig-ma.vercel.app"><img src="./assets/projects/pig-ma.png" alt="pig-ma 무한 캔버스" width="100%" /></a>
       <br /><strong>pig-ma</strong><br />
       <sub>도형·텍스트·커넥터·댓글을 한 화면에서 다루는 무한 캔버스</sub><br />
       <a href="https://github.com/gook-lab/pig-ma">Code</a> · <a href="https://pig-ma.vercel.app">Demo</a>
     </td>
-    <td width="33.33%" valign="top">
-      <a href="https://saju-blond-six.vercel.app"><img src="./assets/projects/myeongri-seojae.png" alt="명리서재 시작 화면" width="100%" /></a>
-      <br /><strong>myeongri-seojae</strong><br />
-      <sub>대운과 시기별 흐름을 차분하게 살펴보는 명리 서비스</sub><br />
-      <a href="https://github.com/gook-lab/myeongri-seojae">Code</a> · <a href="https://saju-blond-six.vercel.app">Demo</a>
-    </td>
-    <td width="33.33%" valign="top">
-      <a href="https://github.com/gook-lab/crypt-survivors"><img src="./assets/projects/crypt-survivors.png" alt="Crypt Survivors 타이틀 화면" width="100%" /></a>
-      <br /><strong>Crypt Survivors</strong><br />
-      <sub>게임 시뮬레이션과 PixiJS 렌더링을 분리한 불릿헤븐 로그라이트</sub><br />
-      <a href="https://github.com/gook-lab/crypt-survivors">Code</a>
-    </td>
   </tr>
 </table>
+
+### 🕹️ FEYS Arcade — 브라우저 게임 10종 · 공용 에셋 허브
+
+[FEYS 다락 오락실](https://feys-arcade.vercel.app)은 직접 만든 게임을 한곳에 모은 허브입니다. 게임마다 배포 상태와 최근 업데이트를 모아 카드에 보여 주고, 패치 노트를 한국어·영어로 함께 제공합니다. 게임에 쓰는 3D 모델·스프라이트·사운드는 [에셋 허브](https://feys-assets.vercel.app)에서 묶음 단위로 버전과 라이선스를 관리합니다.
+
+| Game | Description | Stack |
+| --- | --- | --- |
+| [균열 던전](https://rift-dungeon.vercel.app) | 띄우고 받아치며 연타를 쌓는 2.5D 픽셀 벨트스크롤 액션 | Phaser 3 · TypeScript |
+| [등불수호대](https://lantern-keep.vercel.app) | 영웅으로 싸우고 타워를 키워 등불을 지키는 3D 타워 디펜스 | three.js · React · TypeScript |
+| [달무리](https://moonhalo-gamma.vercel.app) | 무기 두 개를 합쳐 새 무기로 키우는 3D 무리 생존 | three.js · TypeScript |
+| [크립트 서바이버즈](https://crypt-survivors-delta.vercel.app) · [Code](https://github.com/gook-lab/crypt-survivors) | 렌더러 없는 시뮬레이션으로 밸런스를 검증하는 불릿헤븐 로그라이트 | PixiJS 8 · JavaScript · Vitest |
+| [물풍선 대작전](https://water-balloon-arcade-ebon.vercel.app) · [Code](https://github.com/gook-lab/water-balloon-arcade) | 격자 위 물줄기로 상대를 가두는 2D 픽셀 아케이드 | React · JavaScript · Canvas |
+| [도깨비 원정](https://dokkaebi-quest.vercel.app) | 무공을 이어 맞히며 강호를 누비는 무협 횡스크롤 RPG | Phaser 3 · React · Supabase |
+| [유화 여행자](https://oil-forest.vercel.app) · [Code](https://github.com/gook-lab/oil-traveler) | 지도에서 고른 곳을 유화 속 풍경처럼 걷는 탐험 | three.js · JavaScript |
+| [도토리섬](https://dotori-isle.vercel.app) | 현실 시계에 맞춰 섬의 하루가 흐르는 생활 시뮬레이션 | React Three Fiber · TypeScript |
+| [복셀 던전](https://voxel-dungeon.vercel.app) | 복셀 월드를 캐고 지으며 쿼터뷰 던전으로 이어지는 샌드박스 | React Three Fiber · TypeScript |
+| [드래곤 크립트](https://dungeon-craft-nine.vercel.app) | 쓰러뜨릴지 살려 보낼지 고르는 던전 RPG | PixiJS · JavaScript |
+
+### 🧰 Libraries & Tools — 컴포넌트 · 캔버스 · 개발 도구
 
 | Project | Description | Stack |
 | --- | --- | --- |
 | [modul](https://github.com/gook-lab/modul) | 제품별 스타일 확장을 열어 둔 헤드리스 React 컴포넌트 라이브러리 | React · TypeScript · Radix UI · Storybook |
 | [pig-ma](https://github.com/gook-lab/pig-ma) · [Demo](https://pig-ma.vercel.app) | 도형·리치 텍스트·커넥터·댓글을 지원하는 무한 캔버스 라이브러리 | React · Konva · Zustand · Tiptap |
+| [Agent Scheduler](https://github.com/gook-lab/orca-agent-scheduler) | Orca 터미널의 Claude Code·Codex·Gemini CLI에 정해진 시각에 프롬프트를 보내는 플러그인. 터미널이 쉬는 때를 기다려 보내고 결과를 한 줄로 남깁니다 | TypeScript · Orca Plugin API |
+| [SysPulse](https://github.com/gook-lab/syspulse) | AI 개발 세션과 프로세스의 자원 사용량·입력 대기·워크트리를 함께 살펴보는 macOS 메뉴 막대 앱 | Swift · SwiftUI · AppKit |
+
+### 🌱 Apps — 일상에서 쓰는 웹앱
+
+| Project | Description | Stack |
+| --- | --- | --- |
 | [myeongri-seojae](https://github.com/gook-lab/myeongri-seojae) · [Demo](https://saju-blond-six.vercel.app) | 대운과 시기별 흐름을 살펴보는 명리 서비스 | React · TypeScript · Tailwind CSS |
 | [nihongo](https://github.com/gook-lab/nihongo) · [Demo](https://nihan-go-test.netlify.app/) | 간격 반복 학습과 AI 튜터를 결합한 일본어 학습 PWA | React · Firebase · IndexedDB · Gemini |
-| [SysPulse](https://github.com/gook-lab/syspulse) | AI 개발 세션과 프로세스의 자원 사용량·입력 대기·워크트리를 함께 살펴보는 macOS 메뉴 막대 앱 | Swift · SwiftUI · AppKit · macOS APIs |
 | [점심 고르기](https://github.com/gook-lab/lunch-app) · [Demo](https://lunch-app-fawn.vercel.app) | 후보 추첨과 게임 연출을 분리해 팀이 함께 점심을 정하는 웹앱 | React · TypeScript · Firebase · Kakao Maps |
-| [Crypt Survivors](https://github.com/gook-lab/crypt-survivors) | 순수 JavaScript 게임 시뮬레이션과 PixiJS 렌더링을 분리한 불릿헤븐 로그라이트 | JavaScript · PixiJS v8 · Vite · Vitest |
-| [Voxel Dungeon](https://voxel-dungeon.vercel.app) | 복셀 월드 탐험과 쿼터뷰 던전 탐험을 하나의 진행 루프로 연결한 브라우저 게임 | React · TypeScript · Three.js · React Three Fiber · Zustand |
+| [룸 시뮬레이터](https://github.com/gook-lab/room-simulator) · [Demo](https://roomcast-flame.vercel.app) | 2D 평면도를 그리고 1인칭으로 걸어 보는 3D 인테리어 배치 도구 | React · React Three Fiber · Zustand |
 
 더 많은 프로젝트와 구현 과정은 [포트폴리오](https://seonggukyoon-portfolio.vercel.app/)에서 확인할 수 있습니다.
 
